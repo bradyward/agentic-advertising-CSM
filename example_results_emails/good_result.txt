@@ -1,0 +1,84 @@
+Client: Good Dental | Health Score: 7/10 — ACTION REQUIRED
+
+### Ad Campaign Performance ###
+Score: 8/10
+Issues: CTR below high-performer threshold (5.6% vs 8%+), Stable but incremental improvement opportunity in creative engagement
+
+### Appointment Performance ###
+Score: 6/10
+Issues: Show rate 89.3% below 90% gold standard, Returning patient rate 71.8% well below 85% benchmark, Consistent 8-9% cancellation rate suggests systemic intake or confirmation issue, 11% appointment attrition between booking and show-up
+
+
+### Recommendations ###
+
+## Executive Summary
+Good Dental has **excellent ad performance** (5.2x ROAS, efficient spending) but is **losing patients after booking**. The 11% attrition rate between booking and show-up, combined with a 71.8% returning patient rate (13 points below benchmark), suggests the problem isn't driving traffic—it's **converting booked appointments into actual visits and repeat business**.
+
+---
+
+## Recommendations (Priority Order)
+
+### 1. **Implement Automated Appointment Confirmation & Reminder System** (HIGHEST IMPACT)
+**Why this matters:** Your 8.8% cancellation rate is consistent monthly, indicating a systemic issue. You're spending efficiently to drive 48 bookings/month but losing ~4 to cancellations. At your ROAS of 5.2x, each lost appointment costs approximately $67 in wasted ad spend.
+
+**Specific action:**
+- Deploy SMS/email confirmation sequences at 48hrs and 24hrs before appointments
+- Use conditional messaging: "Reply CONFIRM to hold your spot" (increases show rate 3-5% in dental)
+- Offer simple one-click cancellation to capture cancellations *before* they become no-shows
+
+**Expected outcome:** Reduce cancellation rate from 8.8% → 5-6%, recovering 2-3 appointments/month (6-15% improvement)
+
+---
+
+### 2. **Strengthen Post-Appointment Patient Retention Campaign** (ADDRESSES CORE ISSUE)
+**Why this matters:** Your returning patient rate of 71.8% is 13 points below the 85% benchmark. This means roughly 30% of new patients aren't coming back. At 48 new bookings/month, you're losing ~14 patients to churn—a massive leak in lifetime value.
+
+**Specific action:**
+- Create a **post-visit engagement sequence**: 3-day follow-up (quality check), 30-day recall reminder, 60-day treatment recommendation email
+- In ads, emphasize treatments that encourage returns (cleanings, whitening, smile plans) rather than one-off services
+- Add a patient satisfaction survey at 3 days post-visit to catch dissatisfaction early
+
+**Expected outcome:** Improve returning patient rate from 71.8% → 80%+ (adds 8 recurring patients/month by month 3)
+
+---
+
+### 3. **Refine Ad Creative to Target High-Intent Patients** (Reduce Booking-to-Show Friction)
+**Why this matters:** Your CTR is 5.6% (good) but you have an 11% gap between bookings and show-ups. This suggests you're attracting clicks from low-commitment patients. Better targeting reduces cancellations and no-shows before they happen.
+
+**Specific action:**
+- Segment ad audiences: Run separate campaigns for "emergency/urgent care" vs. "preventive/cosmetic"
+- Test ad copy that emphasizes ease of booking and sets clear expectations (e.g., "Book same-day emergency appointment," "30-min new patient exam")
+- Exclude audiences that typically cancel (e.g., users who browse at odd hours, very young demographics if applicable)
+- A/B test: current creative vs. version with stronger commitment language ("Reserve your spot" vs. "Learn more")
+
+**Expected outcome:** Improve show rate from 89.3% → 91-92%, recovering 1-2 appointments/month with higher-quality bookings
+
+---
+
+### 4. **Optimize ROAS Without Sacrificing Quality** (Sustain Excellence)
+**Why this matters:** You're already at 5.2x ROAS (exceeding the 3-5x benchmark), but your CTR is only at industry average. You can push CTR toward 7%+ without compromising the quality of leads, given your strong cancellation management improvements above.
+
+**Specific action:**
+- Increase ad spend by 10-15% to high-performing segments (look for cohorts with >90% show rate)
+- Test higher-value keywords/audiences for clearer ROI attribution
+- Maintain current bid strategy but expand to lookalike audiences of your top 20% converting patients
+
+**Expected outcome:** Scale bookings from 48 → 52-55/month while maintaining or improving show rate and ROAS
+
+---
+
+## 30-Day Success Metrics to Track
+- **Cancellation rate:** Target 6% or below
+- **Show rate:** Target 91%+
+- **Returning patient rate:** Aim for 75% by month 1, 80%+ by month 3
+- **Cost per confirmed show:** Should decrease as cancellations drop
+- **Ad spend efficiency:** Maintain $0.84 CPC
+
+---
+
+## Why These Changes Work Together
+Your ads work great, but **the patient experience breaks down after booking**. Fixing confirmation (rec #1) stops the leak immediately. Improving retention (rec #2) builds long-term patient value. Better-targeted ads (rec #3) ensures you're booking the *right* patients. Together, these shift your focus from "more clicks" to "better outcomes."
+
+---
+
+Please reach out if you have any questions or would like to discuss these recommendations further.

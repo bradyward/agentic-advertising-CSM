@@ -1,0 +1,79 @@
+Client: Amazing Dental | Health Score: 8.5/10 — ACTION REQUIRED
+
+### Ad Campaign Performance ###
+Score: 9/10
+Issues: None
+
+### Appointment Performance ###
+Score: 8/10
+Issues: Returning patient rate below 85% benchmark at 80.3%, Consistent month-over-month ~3% cancellation rate suggests systematic cancellation drivers worth investigating
+
+### Recommendations ###
+
+# Amazing Dental - Marketing & Operations Recommendations
+
+## Executive Summary
+Amazing Dental has **exceptional ad performance** (9/10 overall) with industry-leading CTR and ROAS. However, there's a **critical disconnect**: the practice is attracting high-quality patients but **losing 20% of them after their first visit**. This retention gap is your biggest opportunity.
+
+---
+
+## Recommendations (Priority Order)
+
+### 1. **Implement Post-Appointment Patient Experience Program** (HIGHEST IMPACT)
+**Why:** You're spending $56.72 to acquire patients, but 20% never return—that's ~$11.34 wasted per new patient due to retention failure.
+
+**Action:**
+- Launch a 72-hour post-appointment feedback system (text/email survey asking about experience)
+- Create a "New Patient Welcome" protocol: follow-up call within 24 hours, personalized appointment reminder 48 hours before next visit, incentive for scheduling 6-month checkup at checkout
+- Track which appointment types have lower returning rates—this reveals which services need experience improvement
+
+**Expected Impact:** Moving from 80.3% to 85% retention = 3+ additional returning patients/month at zero acquisition cost
+
+---
+
+### 2. **Investigate & Eliminate the 3% Systematic Cancellation Rate**
+**Why:** 2 cancellations/month is consistent, suggesting a root cause you can fix—not random no-shows.
+
+**Action:**
+- Audit the last 20 cancellations: What appointment types? What times? What patient demographics?
+- Most common culprits: scheduling conflicts (too far in advance), payment concerns (unclear costs), or low appointment value perception
+- Implement same-week appointment availability or "appointment day" confirmation calls 2-3 days prior
+
+**Expected Impact:** Reducing cancellations from 3.1% to 2% = +1-2 additional confirmed appointments/month
+
+---
+
+### 3. **Capitalize on Campaign Momentum with Referral Program**
+**Why:** Your 94% show rate + 80% retention means patients who do stay are highly satisfied. Leverage this.
+
+**Action:**
+- Introduce a "Refer a Friend" incentive program targeting your returning patient base (51.7 patients/month)
+- Even a modest 10% referral rate = 5 new patients/month with 0 ad spend required
+- Promote referral program in post-appointment materials and during recall communications
+
+**Expected Impact:** +5 organic appointments/month at zero cost = potential $280/month additional revenue with current ROAS
+
+---
+
+### 4. **Test Creative Refresh on High-Performing Ad Creative** (OPTIONAL BUT SMART)
+**Why:** Your ads are exceptional, but any creative eventually fatigues. You have room to scale.
+
+**Action:**
+- Identify your top 2-3 ad creatives driving the 11.3% CTR
+- A/B test new variations (different pain points, before/afters, testimonials from patients similar to your 80%+ retention group)
+- Increase budget gradually on winning variations—your ROAS has massive headroom before diminishing returns
+
+**Expected Impact:** Potential 15-20% traffic increase without sacrificing efficiency
+
+---
+
+## Summary Table
+
+| Recommendation | Effort | Timeline | Expected Gain |
+|---|---|---|---|
+| Post-Apt. Experience Program | Medium | 2-3 weeks | +3 returning patients/mo |
+| Cancellation Root Cause Fix | Low | 1-2 weeks | +1-2 appointments/mo |
+| Referral Program | Low | 1 week | +5 organic bookings/mo |
+| Creative Refresh Testing | Medium | 3-4 weeks | +15-20% incremental volume |
+
+**Bottom Line:** Your ad machine is working perfectly. Your gap is *keeping* patients. Fix retention first, then scale the ads.
